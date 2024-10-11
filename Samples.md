@@ -34,6 +34,24 @@
 
 - [Jacob + Katie Schwarz - YouTube](https://www.youtube.com/user/jacobschwarz)
 
+## 影视飓风
+
+- [【4K 120FPS HDR】OPPO FINDX2 屏幕技术演示片——The Origin](https://www.bilibili.com/video/BV1VE411p7SD/)
+- [【4K 120FPS HDR】拍摄一部高帧率短片是什么体验？](https://www.bilibili.com/video/BV1RE411V7Af/)
+- [【顶级画质】B 站首支 4K 120FPS HDR10 影片《文字大战》](https://www.bilibili.com/video/BV1rp4y1e745/)
+- [【4K HDR】能感受到区别吗？iPhone 12 全系杜比视界样片](https://www.bilibili.com/video/BV1Cy4y1B7N6/)
+- [【影视飓风】手机真的需要 HDR 吗？iPhone 12 系列体验](https://www.bilibili.com/video/BV1Qz4y1C7U8/)
+- [十天穿越一万公里，用 12K 杜比全景声给你一场视听浪漫！](https://www.bilibili.com/video/BV1oy4y1M7Rw/)
+- [国足运动员教我踢弧线球，要踢 20 万脚才能学会？？](https://www.bilibili.com/video/BV1ah411h7g6/)
+- [7 分钟掌握杜比视界制作！一部手机就能入门？](https://www.bilibili.com/video/BV14P4y1a7kJ/)
+- [《寒 假 作 业》｜ iPhone 13 Pro Max 拍摄【杜比视界·全景声】短片](https://www.bilibili.com/video/BV1EP4y1w7UF/)
+- [【4K 杜比视界】我们用紫外线拍出了荧光森林！](https://www.bilibili.com/video/BV1rN411x79e/)
+- [【杜比视界】激发你设备的极限画质，影视飓风 2023-2024 免费样片](https://www.bilibili.com/video/BV1hu4m1P7Mu/)
+- [【杜比视界】是建模还是实拍？它真的能骗过人眼！](https://www.bilibili.com/video/BV1KE42157Qp/)
+- [影视飓风为什么不常做 HDR？](https://www.bilibili.com/video/BV1hZ421g7xC/)
+- [【杜比视界】从阿勒泰到魔鬼城，俯瞰不一样的新疆！](https://www.bilibili.com/video/BV1ZM4m1y7aD/)
+- [【杜比视界】从地心飞到云海？冒险拍下夏天的贵州！](https://www.bilibili.com/video/BV1GZ421L7Le/)
+
 ## Linksphotograph
 
 - [Linksphotograph - 哔哩哔哩视频](https://space.bilibili.com/3816626)
