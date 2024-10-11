@@ -1,5 +1,3 @@
-# Samples
-
 ## LG Global
 
 - [8K/4K HDR TV Demo](https://www.youtube.com/playlist?list=PLBtp_AFLHDXFgIKrJI62INCZWTxS_t8Qv)
