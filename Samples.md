@@ -103,7 +103,7 @@
 
 ## Mark Fairchild
 
-- [HDR Images & Appearance](http://markfairchild.org/HDRPS/HDRthumbs.html)
+- [The HDR Photographic Survey: HDR Images & Appearance](http://markfairchild.org/HDRPS/HDRthumbs.html)
 
 ## Troy James Sobotka
 
