@@ -1,0 +1,116 @@
+# Samples
+
+## LG Global
+
+- [8K/4K HDR TV Demo](https://www.youtube.com/playlist?list=PLBtp_AFLHDXFgIKrJI62INCZWTxS_t8Qv)
+
+## Sony | Camera Channel
+
+- [Full frame 4K HDR (HLG) sample movie| Alpha 7 III | Sony | α](https://www.youtube.com/watch?v=aCr2lfMoMPY)
+- [4K HDR (HLG) sample video | Alpha 6600 l Sony | α](https://www.youtube.com/watch?v=3ypGuk6JC6M)
+- [4K HDR(HLG) sample video | RX100 VII | Sony | Cyber-shot](https://www.youtube.com/watch?v=zWinJb88O2g)
+
+## Jacob + Katie Schwarz
+
+- [Jacob + Katie Schwarz - YouTube](https://www.youtube.com/user/jacobschwarz)
+
+## Linksphotograph
+
+- [Linksphotograph - 哔哩哔哩视频](https://space.bilibili.com/3816626)
+- [Links TV - YouTube](https://www.youtube.com/@linksphotograph)
+
+## ShiwuliuqiTV
+
+- [ShiwuliuqiTV - 哔哩哔哩视频](https://space.bilibili.com/18445050)
+- [Shiwuliuqi TV - YouTube](https://www.youtube.com/@shiwuliuqitv)
+
+## karaagesan
+
+- [karaagesan - 哔哩哔哩视频](https://space.bilibili.com/99063124)
+- [kyouu Ko - YouTube](https://www.youtube.com/@user-mn1zd1yf7r)
+
+## ESCAPE 映画
+
+- [ESCAPE 映画 - 哔哩哔哩视频](https://space.bilibili.com/492998437)
+- [HDR 视界频道 | HDR VISION - YouTube](https://www.youtube.com/@wrjack126)
+
+## Osaka BlackCat
+
+- [Osaka BlackCat - YouTube](https://www.youtube.com/@osakablackcat)
+
+## Japan in 8K HDR
+
+**[National Parks of Japan](https://www.youtube.com/@nationalparksofjapan5366)**
+
+- [National Parks of Japan 8K HDR - 日本の国立公園](https://www.youtube.com/watch?v=jccYJqMSdXw)
+- [Akan-Mashu National Park, Japan 8K HDR - 阿寒摩周国立公園](https://www.youtube.com/watch?v=bNvyC04lP4s)
+- [Aso-Kuju National Park, Japan 8K HDR - 阿蘇くじゅう国立公園](https://www.youtube.com/watch?v=zzfdvkEYT-8)
+- [Chubusangaku National Park, Japan 8K HDR - 中部山岳国立公園](https://www.youtube.com/watch?v=l6vkLT8TquI)
+- [Daisen-Oki National Park, Japan 8K HDR - 大山隠岐国立公園](https://www.youtube.com/watch?v=oreKx6mxaBI)
+- [Fuji-Hakone-Izu National Park, Japan 8K HDR - 富士箱根伊豆国立公園](https://www.youtube.com/watch?v=0AbYjy6JRAg)
+- [Ise-Shima National Park, Japan 8K HDR - 伊勢志摩国立公園](https://www.youtube.com/watch?v=d3vWBk2rIuE)
+- [Keramashoto National Park, Japan 8K HDR - 慶良間諸島国立公園](https://www.youtube.com/watch?v=e1Ny1VPJsBs)
+- [Kirishima-Kinkowan National Park, Japan 8K HDR - 霧島錦江湾国立公園](https://www.youtube.com/watch?v=7EVA5i4CEJM)
+- [Nikko National Park, Japan 8K HDR - 日光国立公園](https://www.youtube.com/watch?v=tug5kT2PPLc)
+- [Shikotsu-Toya Natonal Park, Japan 8K HDR -支笏洞爺国立公園](https://www.youtube.com/watch?v=QNVFJggGYV8)
+- [Towada-Hachimantai NationalPark, Japan 8K HDR - 十和田八幡平国立公園](https://www.youtube.com/watch?v=cpzIAzSZXoE)
+
+**[The KANSAI Guide](https://www.youtube.com/@thekansaiguide)**
+
+- [KANSAI JAPAN in 8K HDR Hyperlapse - 関西](https://www.youtube.com/watch?v=1XU7wWDmZd4)
+- [KANSAI JAPAN Nara Mie in 8K HDR - 奈良 三重](https://www.youtube.com/watch?v=VxfY7iBi9qI)
+- [KANSAI JAPAN Fukui Kyoto Shiga in 8K HDR - 福井 京都 滋賀](https://www.youtube.com/watch?v=7efM4pNOilU)
+- [KANSAI JAPAN Wakayama Osaka in 8K HDR - 和歌山 大阪](https://www.youtube.com/watch?v=Swe3NtXBCTY)
+- [KANSAI JAPAN Tokushima Hyogo Tottori in 8K HDR - 徳島 兵庫 鳥取](https://www.youtube.com/watch?v=D1N5ofFNxcI)
+
+**[GoCentralJapan](https://www.youtube.com/@GoCentralJapan)**
+
+- [Go Central Japan in 8K HDR Hyperlapse - 中央日本](https://www.youtube.com/watch?v=XsVGYfsb3sI)
+- [[ver.B] Go Central Japan in 8K HDR Hyperlapse - 中央日本](https://www.youtube.com/watch?v=mm9FHYATpTs)
+- [[ver.C] Go Central Japan in 8K HDR Hyperlapse - 昇龍道](https://www.youtube.com/watch?v=vM-vh7aYERo)
+
+**[Japan Travel "Mie"](https://www.youtube.com/@japantravelmie4723)**
+
+- [Mie, Japan 8K HDR - 三重県](https://www.youtube.com/watch?v=6E80cy3ZDJk)
+- [[nature] Mie, Japan 8K HDR - 三重県](https://www.youtube.com/watch?v=LufjuWOfT74)
+- [[culture] Mie, Japan 8K HDR - 三重県](https://www.youtube.com/watch?v=pM8pRh3Olok)
+- [[food] Mie, Japan 8K HDR - 三重県](https://www.youtube.com/watch?v=nqnmVfn1CxU)
+
+**[Shimada City JAPAN](https://www.youtube.com/@shimadacityjapan187)**
+
+- [Shimada City, Japan in 8K HDR - 島田市 大井川と生きるまち](https://www.youtube.com/watch?v=BrlUXBD8GPI)
+- [[ver.2] Shimada City, Japan in 8K HDR - 島田市 大井川と生きるまち](https://www.youtube.com/watch?v=vGZ4gjZ3Jdw)
+
+**[Ito City, JAPAN](https://www.youtube.com/@itocityjapan3539)**
+
+- [[2020] ITO City, Shizuoka, Japan in 8K HDR - 静岡県伊東市](https://www.youtube.com/watch?v=HrBxi37AQms)
+
+**[KUSHIRO Hokkaido Japan](https://www.youtube.com/@kushirohokkaidojapan5068)**
+
+- [KUSHIRO Hokkaido Japan in 8K HDR - 釧路 [summer ver.]](https://www.youtube.com/watch?v=CNeakmoER7Q)
+- [KUSHIRO Hokkaido Japan in 8K HDR - 釧路 [winter ver.]](https://www.youtube.com/watch?v=nomC35DK75k)
+
+**[ヨロン島 | Yoron Island Japan](https://www.youtube.com/@YoronIslandJapan)**
+
+- [Yoron Island Japan in 8K HDR - 与論島](https://www.youtube.com/watch?v=5MnVakBk850)
+
+## Niklas Haas
+
+- [haasn/hdr-tests: Small sample of HDR test files from my own collection](https://github.com/haasn/hdr-tests)
+
+## Evangelion 4K Ultra HD Blu-ray (DJATOM's BDrip)
+
+- [[Beatrice-Raws] Evangelion 3.0+1.0 Thrice Upon a Time [BDRip 3840x1632 HEVC TrueHD]](https://nyaa.si/view/1675221)
+- [[Beatrice-Raws] Evangelion 3.333 You Can (Not) Redo [BDRip 3840x1632 HEVC TrueHD]](https://nyaa.si/view/1430458)
+
+## Mark Fairchild
+
+- [HDR Images & Appearance](http://markfairchild.org/HDRPS/HDRthumbs.html)
+
+## Troy James Sobotka
+
+- [sobotka/Testing_Imagery: Colourimetric Test Imagery](https://github.com/sobotka/Testing_Imagery)
+
+## Academy Software Foundation
+
+- [AcademySoftwareFoundation/openexr-images: Collection of images associated with the OpenEXR distribution](https://github.com/AcademySoftwareFoundation/openexr-images)
