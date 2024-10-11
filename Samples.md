@@ -2,11 +2,33 @@
 
 - [8K/4K HDR TV Demo](https://www.youtube.com/playlist?list=PLBtp_AFLHDXFgIKrJI62INCZWTxS_t8Qv)
 
-## Sony | Camera Channel
+## ARRIChannel
+
+- ["The Impressionists" | HDR Playlist](https://www.youtube.com/playlist?list=PLqORVKxCwMdM79ndp1-i1216ShgYAKBb2)
+
+## RED Digital Cinema
+
+- [Shot on RED | 8K Shooting Gallery](https://www.youtube.com/playlist?list=PLyUytW0ghPSfMk3rs4GNQtgo-6N2ylsac)
+
+## Sony Camera Channel
 
 - [Full frame 4K HDR (HLG) sample movie| Alpha 7 III | Sony | α](https://www.youtube.com/watch?v=aCr2lfMoMPY)
 - [4K HDR (HLG) sample video | Alpha 6600 l Sony | α](https://www.youtube.com/watch?v=3ypGuk6JC6M)
 - [4K HDR(HLG) sample video | RX100 VII | Sony | Cyber-shot](https://www.youtube.com/watch?v=zWinJb88O2g)
+
+## Nikon Imaging Japan
+
+- [8K【井上卓郎】「8K HDR で旅する日本の山々 with Nikon Z 9」Z 9、Z 24-120mm f/4 S、AI Nikkor 50mm f/1.4S など │ ニコン CP+2023 オンライン](https://www.youtube.com/watch?v=zp1EgtDyKXQ)
+- [【井上卓郎】8KHDR「Wonder Mountains with Nikon Z 9, Z 8」Z 8 、Z 135mm f/1.8 S Plena など │ ニコン CP+2024 オンライン](https://www.youtube.com/watch?v=E4DtzYxN_No)
+
+## Insfinity.Pro | DJI
+
+- [摩登香港｜ DJI INSPIRE3 8K 空中电影机首秀 悟影 Insfinity.Pro](https://www.bilibili.com/video/BV1rm4y117jS/)
+- [「8K60HDR」永夜澳门 MacauNeverSleeps ｜大疆 INSPIRE3 拍摄 悟影 Insfinity.Pro](https://www.bilibili.com/video/BV14m4y1y7Ng/)
+
+## scyrax | miHoYo | NVIDIA
+
+- [符华 · [A]ddiction【次世代卡通渲染】](https://www.bilibili.com/video/BV1fJ411G7N3/)
 
 ## Jacob + Katie Schwarz
 
@@ -31,10 +53,6 @@
 
 - [ESCAPE 映画 - 哔哩哔哩视频](https://space.bilibili.com/492998437)
 - [HDR 视界频道 | HDR VISION - YouTube](https://www.youtube.com/@wrjack126)
-
-## Osaka BlackCat
-
-- [Osaka BlackCat - YouTube](https://www.youtube.com/@osakablackcat)
 
 ## Japan in 8K HDR
 
@@ -92,6 +110,10 @@
 
 - [Yoron Island Japan in 8K HDR - 与論島](https://www.youtube.com/watch?v=5MnVakBk850)
 
+## Osaka BlackCat
+
+- [Osaka BlackCat - YouTube](https://www.youtube.com/@osakablackcat)
+
 ## Niklas Haas
 
 - [haasn/hdr-tests: Small sample of HDR test files from my own collection](https://github.com/haasn/hdr-tests)
@@ -103,7 +125,7 @@
 
 ## Mark Fairchild
 
-- [The HDR Photographic Survey: HDR Images & Appearance](http://markfairchild.org/HDRPS/HDRthumbs.html)
+- [HDR Images & Appearance](http://markfairchild.org/HDRPS/HDRthumbs.html)
 
 ## Troy James Sobotka
 
