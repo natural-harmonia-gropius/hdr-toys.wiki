@@ -85,6 +85,15 @@
 - [Shikotsu-Toya Natonal Park, Japan 8K HDR -支笏洞爺国立公園](https://www.youtube.com/watch?v=QNVFJggGYV8)
 - [Towada-Hachimantai NationalPark, Japan 8K HDR - 十和田八幡平国立公園](https://www.youtube.com/watch?v=cpzIAzSZXoE)
 
+**[KUSHIRO Hokkaido Japan](https://www.youtube.com/@kushirohokkaidojapan5068)**
+
+- [KUSHIRO Hokkaido Japan in 8K HDR - 釧路 [summer ver.]](https://www.youtube.com/watch?v=CNeakmoER7Q)
+- [KUSHIRO Hokkaido Japan in 8K HDR - 釧路 [winter ver.]](https://www.youtube.com/watch?v=nomC35DK75k)
+
+**[ヨロン島 | Yoron Island Japan](https://www.youtube.com/@YoronIslandJapan)**
+
+- [Yoron Island Japan in 8K HDR - 与論島](https://www.youtube.com/watch?v=5MnVakBk850)
+
 **[The KANSAI Guide](https://www.youtube.com/@thekansaiguide)**
 
 - [KANSAI JAPAN in 8K HDR Hyperlapse - 関西](https://www.youtube.com/watch?v=1XU7wWDmZd4)
@@ -99,6 +108,11 @@
 - [[ver.B] Go Central Japan in 8K HDR Hyperlapse - 中央日本](https://www.youtube.com/watch?v=mm9FHYATpTs)
 - [[ver.C] Go Central Japan in 8K HDR Hyperlapse - 昇龍道](https://www.youtube.com/watch?v=vM-vh7aYERo)
 
+**[Shimada City JAPAN](https://www.youtube.com/@shimadacityjapan187)**
+
+- [Shimada City, Japan in 8K HDR - 島田市 大井川と生きるまち](https://www.youtube.com/watch?v=BrlUXBD8GPI)
+- [[ver.2] Shimada City, Japan in 8K HDR - 島田市 大井川と生きるまち](https://www.youtube.com/watch?v=vGZ4gjZ3Jdw)
+
 **[Japan Travel "Mie"](https://www.youtube.com/@japantravelmie4723)**
 
 - [Mie, Japan 8K HDR - 三重県](https://www.youtube.com/watch?v=6E80cy3ZDJk)
@@ -106,23 +120,9 @@
 - [[culture] Mie, Japan 8K HDR - 三重県](https://www.youtube.com/watch?v=pM8pRh3Olok)
 - [[food] Mie, Japan 8K HDR - 三重県](https://www.youtube.com/watch?v=nqnmVfn1CxU)
 
-**[Shimada City JAPAN](https://www.youtube.com/@shimadacityjapan187)**
-
-- [Shimada City, Japan in 8K HDR - 島田市 大井川と生きるまち](https://www.youtube.com/watch?v=BrlUXBD8GPI)
-- [[ver.2] Shimada City, Japan in 8K HDR - 島田市 大井川と生きるまち](https://www.youtube.com/watch?v=vGZ4gjZ3Jdw)
-
 **[Ito City, JAPAN](https://www.youtube.com/@itocityjapan3539)**
 
 - [[2020] ITO City, Shizuoka, Japan in 8K HDR - 静岡県伊東市](https://www.youtube.com/watch?v=HrBxi37AQms)
-
-**[KUSHIRO Hokkaido Japan](https://www.youtube.com/@kushirohokkaidojapan5068)**
-
-- [KUSHIRO Hokkaido Japan in 8K HDR - 釧路 [summer ver.]](https://www.youtube.com/watch?v=CNeakmoER7Q)
-- [KUSHIRO Hokkaido Japan in 8K HDR - 釧路 [winter ver.]](https://www.youtube.com/watch?v=nomC35DK75k)
-
-**[ヨロン島 | Yoron Island Japan](https://www.youtube.com/@YoronIslandJapan)**
-
-- [Yoron Island Japan in 8K HDR - 与論島](https://www.youtube.com/watch?v=5MnVakBk850)
 
 ## Osaka BlackCat
 
