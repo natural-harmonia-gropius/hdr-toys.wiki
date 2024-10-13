@@ -26,10 +26,6 @@
 - [摩登香港｜ DJI INSPIRE3 8K 空中电影机首秀 悟影 Insfinity.Pro](https://www.bilibili.com/video/BV1rm4y117jS/)
 - [「8K60HDR」永夜澳门 MacauNeverSleeps ｜大疆 INSPIRE3 拍摄 悟影 Insfinity.Pro](https://www.bilibili.com/video/BV14m4y1y7Ng/)
 
-## scyrax
-
-- [符华 · [A]ddiction【次世代卡通渲染】](https://t.bilibili.com/360553356221867395)
-
 ## Jacob + Katie Schwarz
 
 - [Jacob + Katie Schwarz - YouTube](https://www.youtube.com/user/jacobschwarz)
@@ -67,6 +63,10 @@
 
 - [ESCAPE 映画 - 哔哩哔哩视频](https://space.bilibili.com/492998437)
 - [HDR 视界频道 | HDR VISION - YouTube](https://www.youtube.com/@wrjack126)
+
+## scyrax
+
+- [符华 · [A]ddiction【次世代卡通渲染】](https://t.bilibili.com/360553356221867395)
 
 ## Japan in 8K HDR
 
