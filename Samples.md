@@ -28,7 +28,7 @@
 
 ## scyrax
 
-- [符华 · [A]ddiction【次世代卡通渲染】](https://www.bilibili.com/video/BV1fJ411G7N3/)
+- [符华 · [A]ddiction【次世代卡通渲染】](https://t.bilibili.com/360553356221867395)
 
 ## Jacob + Katie Schwarz
 
