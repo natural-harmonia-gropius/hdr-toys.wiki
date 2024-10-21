@@ -58,6 +58,7 @@
 - [影视飓风为什么不常做 HDR？](https://www.bilibili.com/video/BV1hZ421g7xC/)
 - [【杜比视界】从阿勒泰到魔鬼城，俯瞰不一样的新疆！](https://www.bilibili.com/video/BV1ZM4m1y7aD/)
 - [【杜比视界】从地心飞到云海？冒险拍下夏天的贵州！](https://www.bilibili.com/video/BV1GZ421L7Le/)
+- [【杜比视界】1年只有10天！金秋的大兴安岭有多出片？](https://www.bilibili.com/video/BV1eTmNY8Eb7/)
 
 ## ESCAPE 映画
 
