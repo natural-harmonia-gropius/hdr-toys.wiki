@@ -111,3 +111,7 @@
 - [AcademySoftwareFoundation/openexr-images: Collection of images associated with the OpenEXR distribution](https://github.com/AcademySoftwareFoundation/openexr-images)
 - [sobotka/Testing_Imagery: Colourimetric Test Imagery](https://github.com/sobotka/Testing_Imagery)
 - [gralk/images: scene-linear test images](https://github.com/gralk/images)
+
+## HDR (Radiance RGBE)
+
+- ooops
