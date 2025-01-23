@@ -67,6 +67,8 @@
   [YouTube](https://www.youtube.com/@user-mn1zd1yf7r)  
   [影视飓风 - 哔哩哔哩视频](https://space.bilibili.com/946974) |
   [YouTube](https://www.youtube.com/@mediastorm6801)  
+  [我的宇宙\_Yoga - 哔哩哔哩视频](https://space.bilibili.com/408496784/video) |
+  [YouTube](https://www.youtube.com/@yogasuniverse2676)  
   [彩蜂摄影大马猫本 - 哔哩哔哩视频](https://space.bilibili.com/44230905) |
   [YouTube](https://www.youtube.com/@colorbee%E5%BD%A9%E8%9C%82%E6%91%84%E5%BD%B1)  
   [ESCAPE 映画 - 哔哩哔哩视频](https://space.bilibili.com/492998437) |
