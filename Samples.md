@@ -114,4 +114,4 @@
 
 ## HDR (Radiance RGBE)
 
-- ooops
+- [High Dynamic Range Image Examples](http://www.anyhere.com/gward/hdrenc/pages/originals.html)
