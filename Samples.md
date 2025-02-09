@@ -90,7 +90,8 @@
   [YouTube](https://www.youtube.com/@HDR_VISION)  
   [Around The World 4K - YouTube](https://www.youtube.com/@aroundtheworld4k)  
   [Osaka BlackCat - YouTube](https://www.youtube.com/@osakablackcat)  
-  [符华 · [A]ddiction【次世代卡通渲染】](https://www.bilibili.com/video/BV1fJ411G7N3/)
+  [符华 · [A]ddiction【次世代卡通渲染】](https://www.bilibili.com/video/BV1fJ411G7N3/) |
+  [米哈游 Addiction Fuka 实时光线追踪 Demo 演示 - 4K](https://www.bilibili.com/video/BV1bQ4y1P7Zy/)
 - Anime Movies  
    [[VCB-Studio] Mary to Majo no Hana / メアリと魔女の花 10-bit 1080p HEVC BDRip [Fin]](https://nyaa.si/view/1060037)  
    [[DMG&VCB-Studio] Tenki no Ko / 天気の子 10-bit 1080p + 2160p HEVC BDRip [MOVIE]](https://nyaa.si/view/1278326)  
