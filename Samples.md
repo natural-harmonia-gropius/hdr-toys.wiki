@@ -68,7 +68,7 @@
   [正在拍照的 Chris - 哔哩哔哩视频](https://space.bilibili.com/392866509)  
   [GA 不丢人 - 哔哩哔哩视频](https://space.bilibili.com/1798786)  
   [XANTO 摄影 - 哔哩哔哩视频](https://space.bilibili.com/550974665)  
-  [PROJECT-GALAXY](https://space.bilibili.com/13224568)  
+  [PROJECT-GALAXY - 哔哩哔哩视频](https://space.bilibili.com/13224568)  
   [光的白龙 - 哔哩哔哩视频](https://space.bilibili.com/1325332)  
   [SL1n_TV - 哔哩哔哩视频](https://space.bilibili.com/35761469)  
   [F64\_ - 哔哩哔哩视频](https://space.bilibili.com/6597314)  
