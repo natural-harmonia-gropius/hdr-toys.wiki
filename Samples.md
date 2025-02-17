@@ -1,28 +1,28 @@
-## HDR (PQ, HLG, DolbyVision)
+## HDR (PQ, HLG, DolbyVision, HDR10+)
 
-- Jellyfishes in the README  
+- **Jellyfishes in the README**  
   [Red](https://github.com/user-attachments/files/17462235/GR000838.zip)
   [Green](https://github.com/user-attachments/files/17462240/GR000840.zip)
   [Blue](https://github.com/user-attachments/files/17462238/GR000841.zip)
-- libplacebo  
+- **libplacebo**  
   [haasn/hdr-tests: Small sample of HDR test files from my own collection](https://github.com/haasn/hdr-tests)
-- LG  
+- **LG**  
   [8K/4K HDR TV Demo](https://www.youtube.com/playlist?list=PLBtp_AFLHDXFgIKrJI62INCZWTxS_t8Qv)
-- ARRI  
+- **ARRI**  
   ["The Impressionists" | HDR Playlist](https://www.youtube.com/playlist?list=PLqORVKxCwMdM79ndp1-i1216ShgYAKBb2)
-- RED  
+- **RED**  
   [Shot on RED | 8K Shooting Gallery](https://www.youtube.com/playlist?list=PLyUytW0ghPSfMk3rs4GNQtgo-6N2ylsac)
-- Sony  
+- **Sony**  
   [Full frame 4K HDR (HLG) sample movie| Alpha 7 III | Sony | α](https://www.youtube.com/watch?v=aCr2lfMoMPY)  
   [4K HDR (HLG) sample video | Alpha 6600 l Sony | α](https://www.youtube.com/watch?v=3ypGuk6JC6M)  
   [4K HDR(HLG) sample video | RX100 VII | Sony | Cyber-shot](https://www.youtube.com/watch?v=zWinJb88O2g)
-- Nikon  
+- **Nikon**  
   [8K【井上卓郎】「8K HDR で旅する日本の山々 with Nikon Z 9」Z 9、Z 24-120mm f/4 S、AI Nikkor 50mm f/1.4S など │ ニコン CP+2023 オンライン](https://www.youtube.com/watch?v=zp1EgtDyKXQ)  
   [【井上卓郎】8KHDR「Wonder Mountains with Nikon Z 9, Z 8」Z 8 、Z 135mm f/1.8 S Plena など │ ニコン CP+2024 オンライン](https://www.youtube.com/watch?v=E4DtzYxN_No)
-- DJI  
+- **DJI**  
   [摩登香港｜ DJI INSPIRE3 8K 空中电影机首秀 悟影 Insfinity.Pro](https://www.bilibili.com/video/BV1rm4y117jS/)  
   [「8K60HDR」永夜澳门 MacauNeverSleeps ｜大疆 INSPIRE3 拍摄 悟影 Insfinity.Pro](https://www.bilibili.com/video/BV14m4y1y7Ng/)
-- Japan in 8K HDR  
+- **Japan in 8K HDR**  
   [National Parks of Japan 8K HDR - 日本の国立公園](https://www.youtube.com/watch?v=jccYJqMSdXw)  
   [Akan-Mashu National Park, Japan 8K HDR - 阿寒摩周国立公園](https://www.youtube.com/watch?v=bNvyC04lP4s)  
   [Aso-Kuju National Park, Japan 8K HDR - 阿蘇くじゅう国立公園](https://www.youtube.com/watch?v=zzfdvkEYT-8)  
@@ -53,7 +53,7 @@
   [[culture] Mie, Japan 8K HDR - 三重県](https://www.youtube.com/watch?v=pM8pRh3Olok)  
   [[food] Mie, Japan 8K HDR - 三重県](https://www.youtube.com/watch?v=nqnmVfn1CxU)  
   [[2020] ITO City, Shizuoka, Japan in 8K HDR - 静岡県伊東市](https://www.youtube.com/watch?v=HrBxi37AQms)
-- User-Generated Content (UGC)  
+- **User-Generated Content (UGC)**  
   [Jacob + Katie Schwarz - YouTube](https://www.youtube.com/user/jacobschwarz)  
   [Linksphotograph - 哔哩哔哩视频](https://space.bilibili.com/3816626) |
   [YouTube](https://www.youtube.com/@linksphotograph)  
@@ -92,7 +92,7 @@
   [Osaka BlackCat - YouTube](https://www.youtube.com/@osakablackcat)  
   [符华 · [A]ddiction【次世代卡通渲染】](https://www.bilibili.com/video/BV1fJ411G7N3/) |
   [米哈游 Addiction Fuka 实时光线追踪 Demo 演示 - 4K](https://www.bilibili.com/video/BV1bQ4y1P7Zy/)
-- Anime Movies  
+- **Anime Movies**  
    [[VCB-Studio] Mary to Majo no Hana / メアリと魔女の花 10-bit 1080p HEVC BDRip [Fin]](https://nyaa.si/view/1060037)  
    [[DMG&VCB-Studio] Tenki no Ko / 天気の子 10-bit 1080p + 2160p HEVC BDRip [MOVIE]](https://nyaa.si/view/1278326)  
    [[Beatrice-Raws] Kimi no Na wa / Your Name [BDRip 3840x2160 HEVC HDR DTSHD]](https://nyaa.si/view/1538811)  
@@ -102,7 +102,7 @@
 
 ## WCG (BT.2020)
 
-- Anime Movies  
+- **Anime Movies**  
   [[Beatrice-Raws] Evangelion 3.0+1.0 Thrice Upon a Time [BDRip 3840x1632 HEVC TrueHD]](https://nyaa.si/view/1675221)  
   [[Beatrice-Raws] Evangelion 3.333 You Can (Not) Redo [BDRip 3840x1632 HEVC TrueHD]](https://nyaa.si/view/1430458)
 
