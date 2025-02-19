@@ -101,6 +101,10 @@
   [1 minute HDR10+ system test](https://ff.de/hdr10plus-metadata-test/)
 - **libplacebo**  
   [haasn/hdr-tests: Small sample of HDR test files from my own collection](https://github.com/haasn/hdr-tests)
+- **Still images**  
+  [静止画の HDR 確認用ページを作っている話 - toruのブログ](https://trev16.hatenablog.com/entry/2024/09/22/212836)  
+  [HDR TEST – BAYSALT](https://baysalt.cn/hdr-test/)  
+  [AVIF测试 | 小黄灯](https://laichi.cc/article/avif-viewing-test)
 
 ## WCG (BT.2020)
 
