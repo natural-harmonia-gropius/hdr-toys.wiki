@@ -43,7 +43,7 @@
   [Osaka BlackCat - YouTube](https://www.youtube.com/@osakablackcat)  
   [符华 · [A]ddiction【次世代卡通渲染】](https://www.bilibili.com/video/BV1fJ411G7N3/) |
   [米哈游 Addiction Fuka 实时光线追踪 Demo 演示 - 4K](https://www.bilibili.com/video/BV1bQ4y1P7Zy/)  
-  [《雄狮少年2》主题曲杜比演示短片来啦～～感受杜比视界与杜比全景声带来的震撼与共鸣，一起致敬“无名的人”！](https://www.bilibili.com/video/BV1xKCBYvEZR/)
+  [《雄狮少年 2》主题曲杜比演示短片来啦～～感受杜比视界与杜比全景声带来的震撼与共鸣，一起致敬“无名的人”！](https://www.bilibili.com/video/BV1xKCBYvEZR/)
 - **LG**  
   [8K/4K HDR TV Demo](https://www.youtube.com/playlist?list=PLBtp_AFLHDXFgIKrJI62INCZWTxS_t8Qv)
 - **ARRI**  
@@ -94,18 +94,21 @@
 - **Anime Movies**  
    [[VCB-Studio] Mary to Majo no Hana / メアリと魔女の花 10-bit 1080p HEVC BDRip [Fin]](https://nyaa.si/view/1060037)  
    [[DMG&VCB-Studio] Tenki no Ko / 天気の子 10-bit 1080p + 2160p HEVC BDRip [MOVIE]](https://nyaa.si/view/1278326)  
+   [[Beatrice-Raws] Ryuu to Sobakasu no Hime [BDRip 3840x1608 HEVC HDR TrueHD]](https://nyaa.si/view/1532057)  
    [[Beatrice-Raws] Kimi no Na wa / Your Name [BDRip 3840x2160 HEVC HDR DTSHD]](https://nyaa.si/view/1538811)  
    [[Beatrice-Raws] Sol Levante [DMRip 3840x2160 HEVC HDR Dolby Vision TrueHD]_rev](https://nyaa.si/view/1541408)  
-[[VCB-Studio] 剧场版 紫罗兰永恒花园 / Gekijouban Violet Evergarden 10-bit 2160p/1080p HEVC BDRip [MOVIE]](https://nyaa.si/view/1718453)  
+[[千夏字幕组&喵萌奶茶屋&VCB-Studio] 轻旅轻营/摇曳露营 / Yuru Camp / ゆるキャン△ 10-bit 2160p/1080p HEVC BDRip [S1-S2 + WEB Reseed + MOVIE]](https://nyaa.si/view/1718110)  
+   [[VCB-Studio] 剧场版 紫罗兰永恒花园 / Gekijouban Violet Evergarden 10-bit 2160p/1080p HEVC BDRip [MOVIE]](https://nyaa.si/view/1718453)  
+   [[VCB-Studio] 刀剑神域 序列之争 / Sword Art Online -Ordinal Scale- / ソードアート・オンライン -オーディナル・スケール- 10-bit 2160p HEVC BDRip [MOVIE Fin]](https://nyaa.si/view/1812409)  
    [[喵萌奶茶屋&VCB-Studio] 铃芽之旅 / Suzume no Tojimari / すずめの戸締まり 10-bit 1080p/2160p HEVC BDRip [MOVIE]](https://nyaa.si/view/1820182)
 - **FF Pictures**  
   [1 minute HDR10+ system test](https://ff.de/hdr10plus-metadata-test/)
 - **libplacebo**  
   [haasn/hdr-tests: Small sample of HDR test files from my own collection](https://github.com/haasn/hdr-tests)
 - **Still images**  
-  [静止画の HDR 確認用ページを作っている話 - toruのブログ](https://trev16.hatenablog.com/entry/2024/09/22/212836)  
+  [静止画の HDR 確認用ページを作っている話 - toru のブログ](https://trev16.hatenablog.com/entry/2024/09/22/212836)  
   [HDR TEST – BAYSALT](https://baysalt.cn/hdr-test/)  
-  [AVIF测试 | 小黄灯](https://laichi.cc/article/avif-viewing-test)
+  [AVIF 测试 | 小黄灯](https://laichi.cc/article/avif-viewing-test)
 
 ## WCG (BT.2020)
 
