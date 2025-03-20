@@ -50,13 +50,14 @@
   ["The Impressionists" | HDR Playlist](https://www.youtube.com/playlist?list=PLqORVKxCwMdM79ndp1-i1216ShgYAKBb2)
 - **RED**  
   [Shot on RED | 8K Shooting Gallery](https://www.youtube.com/playlist?list=PLyUytW0ghPSfMk3rs4GNQtgo-6N2ylsac)
+- **Nikon**  
+  [ニコンCP+2025オンライン](https://www.youtube.com/playlist?list=PLW1QAZk93Tp-4LT8odK-wzfVib03KJiP5)  
+  [8K【井上卓郎】「8K HDR で旅する日本の山々 with Nikon Z 9」Z 9、Z 24-120mm f/4 S、AI Nikkor 50mm f/1.4S など │ ニコン CP+2023 オンライン](https://www.youtube.com/watch?v=zp1EgtDyKXQ)  
+  [【井上卓郎】8KHDR「Wonder Mountains with Nikon Z 9, Z 8」Z 8 、Z 135mm f/1.8 S Plena など │ ニコン CP+2024 オンライン](https://www.youtube.com/watch?v=E4DtzYxN_No)
 - **Sony**  
   [Full frame 4K HDR (HLG) sample movie| Alpha 7 III | Sony | α](https://www.youtube.com/watch?v=aCr2lfMoMPY)  
   [4K HDR (HLG) sample video | Alpha 6600 l Sony | α](https://www.youtube.com/watch?v=3ypGuk6JC6M)  
   [4K HDR(HLG) sample video | RX100 VII | Sony | Cyber-shot](https://www.youtube.com/watch?v=zWinJb88O2g)
-- **Nikon**  
-  [8K【井上卓郎】「8K HDR で旅する日本の山々 with Nikon Z 9」Z 9、Z 24-120mm f/4 S、AI Nikkor 50mm f/1.4S など │ ニコン CP+2023 オンライン](https://www.youtube.com/watch?v=zp1EgtDyKXQ)  
-  [【井上卓郎】8KHDR「Wonder Mountains with Nikon Z 9, Z 8」Z 8 、Z 135mm f/1.8 S Plena など │ ニコン CP+2024 オンライン](https://www.youtube.com/watch?v=E4DtzYxN_No)
 - **DJI**  
   [摩登香港｜ DJI INSPIRE3 8K 空中电影机首秀 悟影 Insfinity.Pro](https://www.bilibili.com/video/BV1rm4y117jS/)  
   [「8K60HDR」永夜澳门 MacauNeverSleeps ｜大疆 INSPIRE3 拍摄 悟影 Insfinity.Pro](https://www.bilibili.com/video/BV14m4y1y7Ng/)
