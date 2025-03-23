@@ -41,6 +41,7 @@
   [YouTube](https://www.youtube.com/@HDR_VISION)  
   [Around The World 4K - YouTube](https://www.youtube.com/@aroundtheworld4k)  
   [Osaka BlackCat - YouTube](https://www.youtube.com/@osakablackcat)  
+  [Eugene Belsky HDR - YouTube](https://www.youtube.com/@EugeneBelsky)  
   [符华 · [A]ddiction【次世代卡通渲染】](https://www.bilibili.com/video/BV1fJ411G7N3/) |
   [米哈游 Addiction Fuka 实时光线追踪 Demo 演示 - 4K](https://www.bilibili.com/video/BV1bQ4y1P7Zy/)  
   [《雄狮少年 2》主题曲杜比演示短片来啦～～感受杜比视界与杜比全景声带来的震撼与共鸣，一起致敬“无名的人”！](https://www.bilibili.com/video/BV1xKCBYvEZR/)
