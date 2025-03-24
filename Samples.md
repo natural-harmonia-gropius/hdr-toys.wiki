@@ -28,6 +28,7 @@
   [极点视达 - 哔哩哔哩视频](https://space.bilibili.com/542430613)  
   [华杨-------- - 哔哩哔哩视频](https://space.bilibili.com/674836885)  
   [Mixro 桃 - 哔哩哔哩视频](https://space.bilibili.com/316288148)  
+  [LCGOAL - 哔哩哔哩视频](https://space.bilibili.com/23013141)  
   [家硕\_JiashuoMedia - 哔哩哔哩视频](https://space.bilibili.com/228311343)  
   [IF う - 哔哩哔哩视频](https://space.bilibili.com/482258981)  
   [捕影工匠 - 哔哩哔哩视频](https://space.bilibili.com/204503973)  
