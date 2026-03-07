@@ -1,4 +1,4 @@
-## HDR (PQ, HLG, DolbyVision, HDR10+)
+## HDR (PQ, HLG, DolbyVision, HDR10+, HDR Vivid)
 
 - **Jellyfishes in the README**  
   [Red](https://github.com/user-attachments/files/17462235/GR000838.zip)
@@ -129,6 +129,7 @@
 - [AcademySoftwareFoundation/openexr-images: Collection of images associated with the OpenEXR distribution](https://github.com/AcademySoftwareFoundation/openexr-images)
 - [sobotka/Testing_Imagery: Colourimetric Test Imagery](https://github.com/sobotka/Testing_Imagery)
 - [gralk/images: scene-linear test images](https://github.com/gralk/images)
+- [ACES Sample Frames full set where to download?](https://community.acescentral.com/t/aces-sample-frames-full-set-where-to-download/5847/5)
 
 ## HDR (Radiance RGBE)
 
