@@ -48,7 +48,8 @@
   [-Stones 石头 - 哔哩哔哩视频](https://space.bilibili.com/3493092980164982)  
   [艺匠空间 - 哔哩哔哩视频](https://space.bilibili.com/3546946614593960)  
   [符华 · [A]ddiction【次世代卡通渲染】](https://www.bilibili.com/video/BV1fJ411G7N3/) |
-  [米哈游 Addiction Fuka 实时光线追踪 Demo 演示 - 4K](https://www.bilibili.com/video/BV1bQ4y1P7Zy/)
+  [米哈游 Addiction Fuka 实时光线追踪 Demo 演示 - 4K](https://www.bilibili.com/video/BV1bQ4y1P7Zy/)  
+  [UP主亲历极端天气6年自制纪录电影-《游弋在风暴之中》](https://www.bilibili.com/video/BV1HbubzbED9)
 - **LG**  
   [8K/4K HDR TV Demo](https://www.youtube.com/playlist?list=PLBtp_AFLHDXFgIKrJI62INCZWTxS_t8Qv)
 - **ARRI**  
